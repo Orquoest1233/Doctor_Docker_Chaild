@@ -7,8 +7,15 @@ Barras laterales de iconos **tipo Photoshop** para **Krita**. Reúne tus paneles
 Funciona con **PyQt5 y PyQt6**, sin dependencias externas.
 
 <!-- Añade tus capturas, por ejemplo en una carpeta /imagenes -->
-![Barra compacta](imagenes/barra-compacta.png)
-![Barra expandida](imagenes/barra-expandida.png)
+## Barra compacta
+<img width="258" height="755" alt="image" src="https://github.com/user-attachments/assets/165d0c76-2aec-4833-9d6d-10c59b2688db" />
+
+## Barra expandida
+<img width="379" height="763" alt="image" src="https://github.com/user-attachments/assets/5a242b9f-9963-4761-a340-663404d1f82a" />
+
+## Configuracion
+<img width="660" height="760" alt="image" src="https://github.com/user-attachments/assets/78250e1e-36e6-4401-b194-ad1a14b7b3bc" />
+
 
 ## Características
 
