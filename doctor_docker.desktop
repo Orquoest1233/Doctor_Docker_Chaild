@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Service
+ServiceTypes=Krita/PythonPlugin
+X-KDE-Library=doctor_docker
+Name=DoctorDocker
+Comment=Vertical icon bar – click to fly out any hidden Krita docker
