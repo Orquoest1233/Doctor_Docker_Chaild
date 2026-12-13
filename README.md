@@ -1,4 +1,4 @@
-# DoctorDocker para Krita
+# Barra lateral desplegable para Krita
 
 - Este complemento fue creado en base a Buli Notes de xanathon, pero replanteado a mi manera con funciones nuevas.
 https://codeberg.org/xanathon/DoctorDocker 
