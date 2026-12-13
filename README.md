@@ -42,6 +42,7 @@ Cada barra tiene su propia configuración:
 2. En Krita abre **Configuración → Administrar recursos → Abrir carpeta de recursos**.
 3. Entra en la carpeta `pykrita` (créala si no existe).
 4. Copia dentro de `pykrita`:
+   - %APPDATA%\krita\pykrita
    - la carpeta `doctor_docker/` <!-- ajusta si tu carpeta se llama distinto -->
    - el archivo `doctor_docker.desktop`
 
@@ -99,4 +100,4 @@ Pendiente de definir.
 
 ## Autor
 
-Creado por **[tu nombre / usuario de GitHub]**.
+Creado por ** [@Orquoest](https://github.com/Orquoest1233)**.
