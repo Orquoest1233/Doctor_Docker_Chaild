@@ -1,5 +1,7 @@
 # DoctorDocker para Krita
 
+- Este complemento fue creado en base a Buli Notes de xanathon, pero replanteado a mi manera con funciones nuevas.
+https://codeberg.org/xanathon/DoctorDocker 
 Barras laterales de iconos **tipo Photoshop** para **Krita**. Reúne tus paneles (capas, color, pinceles, historial…) en una barra compacta y ábrelos como paneles flotantes solo cuando los necesites, para dejar más espacio al lienzo.
 
 Funciona con **PyQt5 y PyQt6**, sin dependencias externas.
